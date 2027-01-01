@@ -11,7 +11,7 @@ const DATA_API_URL =
   'https://ep-rapid-river-aday6dh4.apirest.c-2.us-east-1.aws.neon.tech/neondb/rest/v1'
 
 // Visitors get a short-lived anonymous pass from this address. It goes through
-// this site's own address (see the rewrite in vercel.json).
+// this site's own address (see api/neon-auth.ts).
 const AUTH_URL = `${window.location.origin}/neon-auth`
 
 // After any save, look for changes right away so the page shows them.

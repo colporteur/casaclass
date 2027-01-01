@@ -1,10 +1,14 @@
 {
   "framework": "vite",
-  "functions": { "api/*.ts": { "maxDuration": 300 } },
+  "functions": {
+    "api/*.ts": {
+      "maxDuration": 300
+    }
+  },
   "rewrites": [
     {
       "source": "/neon-auth/:path*",
-      "destination": "https://ep-rapid-river-aday6dh4.neonauth.c-2.us-east-1.aws.neon.tech/neondb/auth/:path*"
+      "destination": "/api/neon-auth?neonPath=:path*"
     }
   ]
 }
