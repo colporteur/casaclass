@@ -2,9 +2,9 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// IMPORTANT: when deploying to GitHub Pages at https://<user>.github.io/<repo>/
-// set base to '/<repo>/'. Override with VITE_BASE if you use a custom domain.
-const base = process.env.VITE_BASE ?? '/casa-class/'
+// Served from the top of its own address on Vercel. Override with VITE_BASE if
+// it ever moves into a sub-folder.
+const base = process.env.VITE_BASE ?? '/'
 
 export default defineConfig({
   base,

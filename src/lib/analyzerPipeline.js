@@ -12,14 +12,11 @@ import {
   DETECT_FALLACIES_URL,
   ASSESS_EVIDENCE_URL,
   CHECK_CONSISTENCY_URL,
-  ASSESS_STEELMAN_URL,
-  SUPABASE_ANON_KEY
+  ASSESS_STEELMAN_URL
 } from './supabase.js'
 
 const HEADERS = {
-  'Content-Type':  'application/json',
-  'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
-  'apikey':        SUPABASE_ANON_KEY
+  'Content-Type':  'application/json'
 }
 
 async function callFn(url, body) {

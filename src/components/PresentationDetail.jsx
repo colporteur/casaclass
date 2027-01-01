@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useNavigate } from 'react-router-dom'
-import { supabase, SUMMARIZE_FUNCTION_URL, SUPABASE_ANON_KEY } from '../lib/supabase.js'
+import { supabase, SUMMARIZE_FUNCTION_URL } from '../lib/supabase.js'
 import { useTable } from '../hooks/useTable.js'
 import { getDisplayName } from '../lib/identity.js'
 import { formatLong, todayISO } from '../lib/dates.js'
@@ -234,9 +234,7 @@ function SummaryCard({ pres, onSaved }) {
       const res = await fetch(SUMMARIZE_FUNCTION_URL, {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
-          'apikey': SUPABASE_ANON_KEY
+          'Content-Type': 'application/json'
         },
         body: JSON.stringify({
           presentation_id: pres.id,
