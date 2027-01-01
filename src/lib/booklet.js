@@ -455,7 +455,7 @@ export async function generateBookletPdf({
   speakers,
   resources,
   groupName = 'Casa Class',
-  projectUrl = 'https://colporteur.github.io/casaclass'
+  projectUrl = 'https://casa-class-lovat.vercel.app'
 }) {
   const sorted = [...(presentations || [])].sort(
     (a, b) => (a.scheduled_date || '').localeCompare(b.scheduled_date || '')

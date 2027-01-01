@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Casa Class has moved</title>
+    <script>
+      // Old links keep working: the page after the site's name carries over.
+      var rest = location.pathname.split('/').slice(2).join('/').replace(/^index\.html$|^404\.html$/, '')
+      location.replace('https://casa-class-lovat.vercel.app/' + rest + location.search + location.hash)
+    </script>
+  </head>
+  <body style="font-family: system-ui, sans-serif; margin: 3rem auto; max-width: 30rem; padding: 0 1rem">
+    <h1>Casa Class has moved</h1>
+    <p>The new address is <a href="https://casa-class-lovat.vercel.app/">casa-class-lovat.vercel.app</a>.</p>
+  </body>
+</html>
